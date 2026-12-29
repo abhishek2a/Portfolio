@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Abhishek S | Commerce graduate and ACCA student</title>
-<meta name="description" content="Abhishek S: B.Com graduate and ACCA student (5 of 13 papers) with tax, Tally, IFRS and warehouse management training. Get in touch.">
+<meta name="description" content="Abhishek S: B.Com graduate and ACCA student (5 of 13 papers) who also builds web apps. Tax, Tally, IFRS and warehouse training. Get in touch.">
 <meta name="theme-color" content="#f2f5f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1814" media="(prefers-color-scheme: dark)">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'">
@@ -13,13 +13,13 @@
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abhishek S | Commerce graduate and ACCA student">
-<meta property="og:description" content="B.Com graduate and ACCA student with tax, Tally and warehouse management training. Get in touch.">
+<meta property="og:description" content="B.Com graduate and ACCA student who builds web apps, with tax, Tally and warehouse training. Get in touch.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6f5e'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"></noscript>
-<noscript><style>@media (max-width:720px){.bar{height:auto!important;flex-wrap:wrap;padding:6px 0}.nav-links{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;border:0!important;padding:0!important}.nav-links a{padding:8px 10px!important}.menu-btn,#themeBtn{display:none!important}}</style></noscript>
+<noscript><style>@media (max-width:920px){.bar{height:auto!important;flex-wrap:wrap;padding:6px 0}.nav-links{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;border:0!important;padding:0!important}.nav-links a{padding:8px 10px!important}.menu-btn,#themeBtn{display:none!important}}</style></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Abhishek S","sameAs":["https://www.linkedin.com/in/abhishek-s-6b6a352b6/"],"alumniOf":"University of Kerala"}
 </script>
@@ -50,7 +50,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
   @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-  @media print{.site-header,.hero,.btns,form,.skip{display:none}section{padding:20px 0}}
+  @media print{.site-header,.hero,.btns,form,.skip,.to-top{display:none}section{padding:20px 0}}
   body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;font-size:1.0625rem}
   a{color:inherit}
   img,svg{max-width:100%}
@@ -156,9 +156,46 @@
   .status.live{border-color:var(--stamp);color:var(--stamp)}
 
   /* Skills */
-  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px;list-style:none}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 40px;list-style:none}
   .skills li{padding:14px 0;border-bottom:1px solid var(--rule);font-weight:500}
   .skills li span{display:block;color:var(--muted);font-weight:400;font-size:.94rem}
+
+  /* Projects */
+  .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .proj{min-width:0;background:var(--paper);border:2px solid var(--ink);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:16px}
+  .proj.featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px 44px;padding:30px;box-shadow:6px 6px 0 var(--green)}
+  .proj.featured .proj-main{grid-column:1;grid-row:1}
+  .proj.featured .proj-feat{grid-column:2;grid-row:1 / span 2}
+  .proj.featured .proj-actions{grid-column:1;grid-row:2;align-self:end}
+  .proj-main{display:flex;flex-direction:column;gap:14px}
+  .proj-top{display:flex;align-items:center;gap:14px}
+  .proj-top > div{min-width:0}
+  .proj h3,.proj-sub,.chips li,.feat li,.proj-desc{overflow-wrap:anywhere}
+  .mono{flex-shrink:0;width:48px;height:48px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:8px;background:var(--green);color:var(--green-ink);font:700 1.05rem var(--display);letter-spacing:.02em}
+  .proj h3{font-family:var(--display);font-size:1.3rem;line-height:1.2}
+  .proj.featured h3{font-size:1.65rem}
+  .proj-sub{color:var(--muted);font-size:.94rem}
+  .proj-desc{max-width:36em}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
+  .chips li{font-size:.84rem;font-weight:500;padding:3px 10px;border:1.5px solid var(--rule);border-radius:999px;background:var(--paper2)}
+  .proj-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+  .proj-actions .btn-sm{margin-top:0}
+  .proj-feat h4{font-family:var(--display);font-size:1.02rem;margin-bottom:6px}
+  .feat{list-style:none}
+  .feat li{position:relative;padding:8px 0 8px 22px;border-bottom:1px dashed var(--rule);font-size:.95rem;line-height:1.5}
+  .feat li:last-child{border-bottom:0}
+  .feat li::before{content:"";position:absolute;left:2px;top:1.05em;width:8px;height:8px;border-radius:2px;background:var(--green)}
+  .more summary{cursor:pointer;list-style:none;padding:8px 0;font-weight:600;font-size:.94rem;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:3px;width:fit-content}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::after{content:" +"}
+  .more[open] summary::after{content:" \2212"}
+
+  /* Scroll progress and back to top */
+  .progress{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--green);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+  .to-top{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:15;width:48px;height:48px;display:grid;place-items:center;border-radius:12px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);box-shadow:3px 3px 0 var(--green);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  @media (prefers-reduced-motion:reduce){.to-top{transition:none}}
 
   /* Certifications */
   .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;list-style:none}
@@ -230,15 +267,18 @@
     .hero .wrap{grid-template-columns:1fr;gap:40px}
     .contact-grid{grid-template-columns:1fr;gap:32px}
   }
-  @media (min-width:721px) and (max-width:900px){
-    .nav-links{gap:0}
-    .nav-links a{padding:8px 9px;font-size:.92rem}
-  }
-  @media (max-width:720px){
+  @media (max-width:920px){
     .menu-btn{display:grid}
     .nav-links{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:1px solid var(--rule);padding:8px 14px 14px}
     .nav-links.open{display:flex}
     .nav-links a{padding:14px 10px}
+    .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .proj:last-child{grid-column:1/-1}
+    .proj.featured{grid-template-columns:minmax(0,1fr)}
+    .proj.featured .proj-main,.proj.featured .proj-feat,.proj.featured .proj-actions{grid-column:1;grid-row:auto}
+  }
+  @media (max-width:720px){
+    .proj-actions .btn{flex:1 1 140px}
     .hero{padding:48px 0 56px}
     section{padding:54px 0}
     .t-cols{grid-template-columns:1fr}
@@ -255,6 +295,10 @@
     .ledger td:last-child{padding-top:8px}
     .ledger td:first-child{font-size:1.08rem}
     footer .wrap{flex-direction:column}
+    .projects{grid-template-columns:minmax(0,1fr)}
+    .proj:last-child{grid-column:auto}
+    .proj,.proj.featured{padding:20px}
+    .proj.featured h3{font-size:1.4rem}
     .prog-body{grid-template-columns:1fr;padding:16px 18px}
     .prog-actions{grid-column:1;grid-row:auto;justify-content:flex-start;margin-top:12px}
   }
@@ -269,6 +313,7 @@
     <nav aria-label="Main">
       <ul class="nav-links" id="menu">
         <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#certifications">Certificates</a></li>
@@ -286,6 +331,7 @@
       </button>
     </div>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
@@ -297,7 +343,8 @@
         <p class="lede-box"><span class="lede">I'm Abhishek, from Kerala. I hold a B.Com from the University of Kerala and I'm building on it with ACCA, where 5 of 13 papers are complete and I'm now preparing for Audit and Assurance (AA). I also hold certificates in tax and Tally and training in warehouse and inventory management.</span></p>
         <div class="btns">
           <a class="btn btn-solid" href="#contact">Send me a message</a>
-          <a class="btn btn-line" href="https://www.linkedin.com/in/abhishek-s-6b6a352b6/" target="_blank" rel="noopener noreferrer">View LinkedIn profile</a>
+          <a class="btn btn-line" href="#projects">View projects</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/abhishek-s-6b6a352b6/" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn profile (opens in a new tab)">LinkedIn</a>
         </div>
       </div>
 
@@ -328,13 +375,177 @@
       <div class="prose">
         <p>I studied commerce at the University of Kerala and chose accounting and finance as my direction. I'm now working through the ACCA qualification. I have completed 5 of the 13 papers and I'm preparing for Audit and Assurance (AA).</p>
         <p>Alongside my degree I completed the BAFC course with Entri and trained in warehouse and inventory management with SLBS Marklance. That gives me a view of how numbers in the books connect to goods on the shelf. I've also earned certificates in tax, Tally, IFRS and generative AI.</p>
+        <p>I also build web apps for study planning and personal finance. Four of them are in the Projects section below, each with a live demo and source code.</p>
         <p>I'm happy to connect with recruiters, fellow ACCA students and anyone in accounting and finance.</p>
       </div>
     </div>
   </section>
 
+  <!-- PROJECTS -->
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="intro">Web apps I built for study planning, productivity and personal finance. Each one is a progressive web app with a live demo and public source code.</p>
+      <div class="projects">
+      <article class="proj featured" aria-labelledby="academicpulse-h">
+        <div class="proj-main">
+          <div class="proj-top">
+            <span class="mono" aria-hidden="true">AP</span>
+            <div>
+              <h3 id="academicpulse-h">AcademicPulse</h3>
+              <p class="proj-sub">Study analytics and exam-readiness app</p>
+            </div>
+          </div>
+          <p class="proj-desc">A study analytics and exam-readiness web app that helps students track consistency, attendance and progress across their courses.</p>
+          <ul class="chips" aria-label="Tech stack">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JavaScript</li>
+              <li>Firebase Auth</li>
+              <li>Firestore</li>
+              <li>Chart.js</li>
+              <li>jsPDF</li>
+              <li>pdf.js</li>
+              <li>PWA (installable, offline-ready)</li>
+          </ul>
+        </div>
+        <div class="proj-feat">
+            <h4>Key features</h4>
+            <ul class="feat">
+              <li>Dashboard with daily, weekly and monthly study targets, streaks and session history</li>
+              <li>Attendance and day-report calendar with monthly metrics and daily logs</li>
+              <li>Syllabus and course management across multiple courses</li>
+              <li>Mock-test logger with topic-by-topic readiness analytics and recommendations</li>
+              <li>Report analyser (drag-and-drop PDF processing in the browser), global search and PDF export</li>
+            </ul>
+        </div>
+        <div class="proj-actions">
+          <a class="btn btn-solid btn-sm" href="https://abhishek2a.github.io/AcademicPulse/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of AcademicPulse (opens in a new tab)">Live demo</a>
+          <a class="btn btn-line btn-sm" href="https://github.com/abhishek2a/AcademicPulse" target="_blank" rel="noopener noreferrer" aria-label="AcademicPulse source code on GitHub (opens in a new tab)">View code</a>
+        </div>
+      </article>
+      <article class="proj" aria-labelledby="studytracker-h">
+        <div class="proj-main">
+          <div class="proj-top">
+            <span class="mono" aria-hidden="true">ST</span>
+            <div>
+              <h3 id="studytracker-h">Study Tracker</h3>
+              <p class="proj-sub">Study planning and revision app</p>
+            </div>
+          </div>
+          <p class="proj-desc">A study-planning web app that helps students track daily study plans, revision cycles and mock exams.</p>
+          <ul class="chips" aria-label="Tech stack">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES Modules)</li>
+              <li>Firebase Auth</li>
+              <li>Firestore</li>
+              <li>Web App Manifest</li>
+              <li>Service Worker</li>
+              <li>canvas-confetti</li>
+              <li>Web Audio API</li>
+          </ul>
+        </div>
+        <div class="proj-feat">
+            <h4>Key features</h4>
+            <ul class="feat">
+              <li>Spaced-repetition recommendations that suggest the top topics to revise today, based on difficulty ratings</li>
+              <li>Statistics dashboard: completion speed, remaining hours, daily streak and projected finish date</li>
+              <li>Live leaderboard based on syllabus coverage, mock exams and consistency</li>
+            </ul>
+            <details class="more">
+              <summary>More features (2)</summary>
+              <ul class="feat">
+              <li>Gamification with audio feedback and celebration animations</li>
+              <li>Dark and AMOLED mode, installable PWA with offline caching and cloud sync</li>
+              </ul>
+            </details>
+        </div>
+        <div class="proj-actions">
+          <a class="btn btn-solid btn-sm" href="https://abhishek2a.github.io/Study-Tracker/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of Study Tracker (opens in a new tab)">Live demo</a>
+          <a class="btn btn-line btn-sm" href="https://github.com/abhishek2a/Study-Tracker" target="_blank" rel="noopener noreferrer" aria-label="Study Tracker source code on GitHub (opens in a new tab)">View code</a>
+        </div>
+      </article>
+      <article class="proj" aria-labelledby="planner-h">
+        <div class="proj-main">
+          <div class="proj-top">
+            <span class="mono" aria-hidden="true">PL</span>
+            <div>
+              <h3 id="planner-h">Planner</h3>
+              <p class="proj-sub">Daily planner and life tracker</p>
+            </div>
+          </div>
+          <p class="proj-desc">A personal productivity and study planner that combines daily planning, habits and life tracking in one dashboard.</p>
+          <ul class="chips" aria-label="Tech stack">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JavaScript</li>
+              <li>PWA (manifest + service worker)</li>
+          </ul>
+        </div>
+        <div class="proj-feat">
+            <h4>Key features</h4>
+            <ul class="feat">
+              <li>“Today at a Glance” score combining study, tasks and day rating, with mood check-in</li>
+              <li>Study log with daily goal tracking, plans, courses and scheduled time blocks</li>
+              <li>Task and activity management with upcoming schedule view</li>
+            </ul>
+            <details class="more">
+              <summary>More features (2)</summary>
+              <ul class="feat">
+              <li>Habit tracking, sleep log and workout log</li>
+              <li>Journal and day rating, with an analytics dashboard</li>
+              </ul>
+            </details>
+        </div>
+        <div class="proj-actions">
+          <a class="btn btn-solid btn-sm" href="https://abhishek2a.github.io/Planner/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of Planner (opens in a new tab)">Live demo</a>
+          <a class="btn btn-line btn-sm" href="https://github.com/abhishek2a/Planner" target="_blank" rel="noopener noreferrer" aria-label="Planner source code on GitHub (opens in a new tab)">View code</a>
+        </div>
+      </article>
+      <article class="proj" aria-labelledby="fintrack-h">
+        <div class="proj-main">
+          <div class="proj-top">
+            <span class="mono" aria-hidden="true">FT</span>
+            <div>
+              <h3 id="fintrack-h">FinTrack</h3>
+              <p class="proj-sub">Personal expense tracker</p>
+            </div>
+          </div>
+          <p class="proj-desc">A smart personal expense tracker for recording spending, setting a monthly budget and understanding where money goes.</p>
+          <ul class="chips" aria-label="Tech stack">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JavaScript</li>
+              <li>PWA (manifest + service worker)</li>
+          </ul>
+        </div>
+        <div class="proj-feat">
+            <h4>Key features</h4>
+            <ul class="feat">
+              <li>Category breakdown with top categories and daily spending view for the month</li>
+              <li>Monthly trend chart over the last 6 months</li>
+              <li>Monthly budget limit with warnings when 80% of the budget is used</li>
+            </ul>
+            <details class="more">
+              <summary>More features (2)</summary>
+              <ul class="feat">
+              <li>Auto-categorise: suggests a category from the expense note</li>
+              <li>Cloud sync status, light and dark theme, account and password management</li>
+              </ul>
+            </details>
+        </div>
+        <div class="proj-actions">
+          <a class="btn btn-solid btn-sm" href="https://abhishek2a.github.io/FinTrack/" target="_blank" rel="noopener noreferrer" aria-label="Live demo of FinTrack (opens in a new tab)">Live demo</a>
+          <a class="btn btn-line btn-sm" href="https://github.com/abhishek2a/FinTrack" target="_blank" rel="noopener noreferrer" aria-label="FinTrack source code on GitHub (opens in a new tab)">View code</a>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
   <!-- EDUCATION -->
-  <section id="education" class="alt">
+  <section id="education">
     <div class="wrap">
       <h2>Education and training</h2>
       <p class="intro">Where I studied, what I completed and what I'm working on now.</p>
@@ -373,7 +584,7 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills">
+  <section id="skills" class="alt">
     <div class="wrap">
       <h2>Skills</h2>
       <p class="intro">What I've trained in so far.</p>
@@ -387,12 +598,15 @@
         <li>Tally ERP<span>Tally Education and Entri certificates</span></li>
         <li>Generative AI basics<span>Google Cloud badge</span></li>
         <li>Zoho Books<span>Entri Elevate Summer Camp for Commerce</span></li>
+        <li>Web development<span>HTML5, CSS3 and JavaScript projects</span></li>
+        <li>Firebase<span>Authentication and Firestore in my apps</span></li>
+        <li>Progressive web apps<span>Installable, offline-ready apps</span></li>
       </ul>
     </div>
   </section>
 
   <!-- CERTIFICATIONS -->
-  <section id="certifications" class="alt">
+  <section id="certifications">
     <div class="wrap">
       <h2>Certifications</h2>
       <p class="intro">Professional certificates I've earned, with a link to verify each one where the issuer provides it.</p>
@@ -491,7 +705,7 @@
   </section>
 
   <!-- LINKEDIN -->
-  <section id="linkedin">
+  <section id="linkedin" class="alt">
     <div class="wrap">
       <h2>Find me on LinkedIn</h2>
       <p class="intro">My profile has my latest updates. Send a connection request and say hello.</p>
@@ -511,7 +725,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="alt">
+  <section id="contact">
     <div class="wrap contact-grid">
       <div class="side">
         <h2>Get in touch</h2>
@@ -554,6 +768,8 @@
   </div>
   <img id="lbImg" alt="">
 </dialog>
+
+<a class="to-top" id="toTop" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 
 <footer>
   <div class="wrap">
@@ -599,7 +815,7 @@
   document.addEventListener("click", function (e) {
     if (!menu.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
   });
-  window.addEventListener("resize", function () { if (window.innerWidth > 720) setMenu(false); });
+  window.addEventListener("resize", function () { if (window.innerWidth > 920) setMenu(false); });
 
   /* Highlight the current section in the menu */
   var links = {};
@@ -629,6 +845,23 @@
   function closeViewer(){ if (lb.close) lb.close(); else lb.removeAttribute("open"); }
   document.getElementById("lbClose").addEventListener("click", closeViewer);
   lb.addEventListener("click", function (e) { if (e.target === lb) closeViewer(); });
+
+  /* Scroll progress and back to top */
+  var progressBar = document.querySelector(".progress");
+  var toTop = document.getElementById("toTop");
+  var scrollTick = false;
+  function onScroll() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var y = window.pageYOffset;
+    progressBar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+    toTop.classList.toggle("show", y > 700);
+    scrollTick = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!scrollTick) { scrollTick = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  window.addEventListener("resize", onScroll);
+  onScroll();
 
   /* Contact form */
   var form = document.getElementById("contactForm");
